@@ -10,6 +10,12 @@ public class ScoreManager : MonoBehaviour
 
     private int score = 0;
 
+    // Permite consultar a pontuação atual
+    public int CurrentScore
+    {
+        get { return score; }
+    }
+
     void Awake()
     {
         Instance = this;
