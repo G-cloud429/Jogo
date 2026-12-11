@@ -36,7 +36,7 @@ public class GameTimer : MonoBehaviour
             if (timeRemaining <= 0f)
             {
                 timeRemaining = 0f;
-                EndGame();
+                GoToLevel2();
             }
 
             UpdateTimerDisplay();
@@ -50,6 +50,17 @@ public class GameTimer : MonoBehaviour
             timerText.text = "TEMPO: " +
                 Mathf.CeilToInt(timeRemaining);
         }
+    }
+
+    void GoToLevel2()
+    {
+        if (gameEnded) return;
+
+        gameEnded = true;
+
+        Time.timeScale = 1f;
+
+        SceneManager.LoadScene("Level2");
     }
 
     public void EndGame()
@@ -82,19 +93,9 @@ public class GameTimer : MonoBehaviour
             finalScoreText.text =
                 message + "\nPontuação: " + score;
         }
-        else
-        {
-            Debug.LogError("FinalScoreText não está associado!");
-        }
 
         if (gameOverPanel != null)
-        {
             gameOverPanel.SetActive(true);
-        }
-        else
-        {
-            Debug.LogError("GameOverPanel não está associado!");
-        }
 
         Time.timeScale = 0f;
 

@@ -11,6 +11,13 @@ public class ObstacleCollision : MonoBehaviour
         {
             ScoreManager.Instance.AddPoints(-penalty);
 
+            ShockEffect shock = other.GetComponent<ShockEffect>();
+
+            if (shock != null)
+            {
+                shock.TakeShock();
+            }
+
             Debug.Log("Cuidado! Perdeste " + penalty + " pontos!");
         }
     }

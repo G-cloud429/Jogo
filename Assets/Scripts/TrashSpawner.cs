@@ -6,8 +6,8 @@ public class TrashSpawner : MonoBehaviour
 {
     public GameObject[] trashPrefabs;
 
-    public float spawnInterval = 2.5f;
-    public int maxTrash = 7;
+    public float spawnInterval = 1.0f;
+    public int maxTrash = 25;
 
     private float timer = 0f;
     private List<GameObject> activeTrash = new List<GameObject>();
