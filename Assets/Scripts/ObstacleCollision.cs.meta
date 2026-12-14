@@ -1,2 +1,12 @@
 fileFormatVersion: 2
 guid: ad472e184b55d66468c3a045a43a18a1
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - shockSound: {fileID: 8300000, guid: 6d1d9771a9452f64b8bf512536da344e, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
